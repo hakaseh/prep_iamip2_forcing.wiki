@@ -2,7 +2,7 @@ Welcome to the prep_iamip2_forcing wiki!
 
 # How to download the atmospheric forcing dataset for the IAMIP2 projection runs
 
-If you are an NCI user, the dataset is available at `TBD`.
+If you are an NCI user, the dataset is available at `/g/data/ks32/CLEX_Data/CMCC-ESM2_EC-Earth3_SSP126_SSP585_JRA55-do_IAMIP2_pro/v1-0` or `g/data/ks32/CLEX_Data/EC-Earth3_SSP585_JRA55-do_IAMIP2_pro/v1-0`.
 
 If you are not an NCI user, you can download the dataset using `wget`. Below is an example for the EC-Earth3_SSP585 case (provided by Paola):
 
